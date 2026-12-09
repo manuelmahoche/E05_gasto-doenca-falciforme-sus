@@ -1,0 +1,10 @@
+Verificação independente dos resultados do manuscrito E05 (09/12/2026)
+
+Os valores do manuscrito de dezembro usam deflação mensal pelo IPCA; o script 01_preparar_dados.R só a aplica se existir
+1.data/raw/ipca_mensal.csv. Como esse arquivo não estava no projeto, a verificação foi feita numa cópia do projeto:
+1) copiar 2.code/verificacao/ipca_mensal.csv para 1.data/raw/ (série reconstruída da tabela de fatores da rodada 2);
+2) rodar 2.code/01_preparar_dados.R, 02, 03, 04 e 05 (E05_ROOT apontando para a cópia);
+3) rodar v01.R a v04.R desta pasta.
+v01: seleção, decomposição, HSCT, HEMOPE, Theil, Paraná. v02: APC mensal com erro escolhido por AIC, N dos modelos.
+v03: estados, procedimento 0303020040, APC anuais (z e t), IPCA-Saúde, indicador de pandemia. v04: APC anual com indicador.
+Os scripts 04 e 05 reproduziram os modelos A, B e C (razões de médias, MRR, razões por UF, teste de Park).
