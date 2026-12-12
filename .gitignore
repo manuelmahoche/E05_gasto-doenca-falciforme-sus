@@ -10,6 +10,13 @@
 !2.code/verificacao/*.R
 !2.code/verificacao/*.csv
 !2.code/verificacao/LEIA-ME.txt
+# tabelas auxiliares públicas necessárias para correr o código
+!1.data/
+!1.data/raw/
+!1.data/raw/territorial/
+!1.data/raw/territorial/*.csv
+!1.data/raw/externo/
+!1.data/raw/externo/populacao_uf_sidra6579.csv
 # nunca versionar microdados, saídas, documentos ou manuscritos
 *.parquet
 *.rds
