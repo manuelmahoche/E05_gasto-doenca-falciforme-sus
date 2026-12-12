@@ -39,6 +39,7 @@ Run every command from the root of the repository.
    Rscript 2.code/07_diagnosticos_modelo.R
    Rscript 2.code/08_pendencias_robustez.R
    Rscript 2.code/09_sensibilidades_modelo_C.R
+   Rscript 2.code/10_uti_e_tendencia_sem_transplante.R
    ```
 
 The scripts in `2.code/verificacao/` recompute results reported in the article, including the monthly trend models (see `LEIA-ME.txt` there). Set the environment variable `E05_ROOT` to run from another folder.
