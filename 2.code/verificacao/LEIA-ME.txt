@@ -8,3 +8,4 @@ Os valores do manuscrito de dezembro usam deflação mensal pelo IPCA; o script 
 v01: seleção, decomposição, HSCT, HEMOPE, Theil, Paraná. v02: APC mensal com erro escolhido por AIC, N dos modelos.
 v03: estados, procedimento 0303020040, APC anuais (z e t), IPCA-Saúde, indicador de pandemia. v04: APC anual com indicador.
 Os scripts 04 e 05 reproduziram os modelos A, B e C (razões de médias, MRR, razões por UF, teste de Park).
+v06: convergência dos modelos gama e Tweedie (modelo A). Resultado em 3.output/rodada2_mensal/v06_convergencia.log.

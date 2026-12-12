@@ -1,0 +1,17 @@
+# Repositório só de código: tudo é ignorado, exceto o que está listado abaixo.
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!2.code/
+!2.code/*.R
+!2.code/verificacao/
+!2.code/verificacao/*.R
+!2.code/verificacao/*.csv
+!2.code/verificacao/LEIA-ME.txt
+# nunca versionar microdados, saídas, documentos ou manuscritos
+*.parquet
+*.rds
+*.docx
+*.xlsx
